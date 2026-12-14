@@ -211,15 +211,15 @@ export default function LoginPage() {
         <Box sx={{ display: "flex", alignItems: "center", gap: "0.5rem", mb: "1.75rem" }}>
           <Box sx={{
             px: "0.625rem", py: "0.25rem", borderRadius: "0.375rem",
-            bgcolor: "rgba(16,185,129,0.12)",
-            border: "1px solid rgba(16,185,129,0.25)",
+            bgcolor: "rgba(245,158,11,0.12)",
+            border: "1px solid rgba(245,158,11,0.3)",
           }}>
-            <Typography variant="caption" sx={{ color: "success.main", fontWeight: 700, letterSpacing: "0.06em" }}>
-              LIVE
+            <Typography variant="caption" sx={{ color: "warning.main", fontWeight: 700, letterSpacing: "0.06em" }}>
+              DEMO
             </Typography>
           </Box>
           <Typography variant="caption" color="text.disabled">
-            En producción · EC2 + Vercel
+            Interfaz online · motor de forecasting local (Docker)
           </Typography>
         </Box>
 

@@ -41,6 +41,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import { useTheme } from "@mui/material/styles";
 import { FloatingChat } from "@/components/chat/FloatingChat";
+import { DemoBanner } from "@/components/DemoBanner";
 import { signOut, useSession } from "@/lib/auth-client";
 
 // ── Constants ─────────────────────────────────────────────────────────────────
@@ -601,6 +602,7 @@ export default function DashboardLayout({
 
 			{/* Floating chat */}
 			<FloatingChat />
+			<DemoBanner />
 		</Box>
 	);
 }
